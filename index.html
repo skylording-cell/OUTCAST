@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <title>SONIC VAULT — Luxury Music Archive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="SONIC VAULT home"><span class="mark">SV</span><span>SONIC <b>VAULT</b></span></a>
+      <div class="top-actions">
+        <div class="wallet"><span class="coin">✦</span><span id="balance">2 500</span></div>
+        <button class="avatar" data-page="profile" aria-label="Профиль">A</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page active" id="home-page">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="live-dot"></span> PRIVATE MUSIC ARCHIVE / VOL. 001</div>
+            <h1>THE SOUND<br><em>OF CULTURE.</em></h1>
+            <p>Собирай артистов, редкие релизы и знаковые моменты музыкального интернета.</p>
+            <button class="primary-btn" data-page="cases">ОТКРЫТЬ АРХИВ <span>↗</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="chrome-disc"><div class="disc-center">SV</div></div>
+            <div class="hero-index">№ 001 — EST. 2026</div>
+          </div>
+          <div class="hero-grain"></div>
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow">CURATED DROPS</div><h2>Избранные кейсы</h2></div>
+          <button class="text-btn" data-page="cases">ВСЕ КЕЙСЫ ↗</button>
+        </div>
+        <div class="case-grid featured" id="featured-cases"></div>
+
+        <div class="section-heading compact-heading">
+          <div><div class="eyebrow">YOUR COLLECTION</div><h2>Твой архив</h2></div>
+          <button class="text-btn" data-page="vault">ОТКРЫТЬ ↗</button>
+        </div>
+        <div class="stat-strip">
+          <div><strong id="home-items">0</strong><span>ПРЕДМЕТОВ</span></div>
+          <div><strong id="home-rare">0</strong><span>RARE+</span></div>
+          <div><strong id="home-percent">0%</strong><span>АРХИВ СОБРАН</span></div>
+        </div>
+      </section>
+
+      <section class="page" id="cases-page">
+        <div class="page-intro"><div class="eyebrow">THE CASE CATALOGUE</div><h1>Выбери свой<br><em>DROP.</em></h1><p>Каждый кейс — отдельная часть музыкальной культуры.</p></div>
+        <div class="filter-row" id="case-filters">
+          <button class="filter active" data-filter="all">ВСЁ</button>
+          <button class="filter" data-filter="artist">ARTISTS</button>
+          <button class="filter" data-filter="track">TRACKS</button>
+          <button class="filter" data-filter="album">ALBUMS</button>
+        </div>
+        <div class="case-grid" id="all-cases"></div>
+      </section>
+
+      <section class="page" id="vault-page">
+        <div class="page-intro"><div class="eyebrow">PERSONAL COLLECTION</div><h1>THE <em>VAULT.</em></h1><p>Твоя личная коллекция музыкальных находок.</p></div>
+        <div class="vault-summary"><div><strong id="vault-count">0</strong><span>COLLECTED</span></div><div><strong id="vault-value">0</strong><span>RARE SCORE</span></div></div>
+        <div class="filter-row" id="vault-filters">
+          <button class="filter active" data-vfilter="all">ВСЁ</button>
+          <button class="filter" data-vfilter="artist">ARTISTS</button>
+          <button class="filter" data-vfilter="track">TRACKS</button>
+          <button class="filter" data-vfilter="album">ALBUMS</button>
+        </div>
+        <div class="collection-grid" id="collection-grid"></div>
+        <div class="empty-state" id="empty-state"><div class="empty-symbol">◇</div><h3>Архив пока пуст</h3><p>Открой первый кейс, чтобы получить свою первую находку.</p><button class="primary-btn" data-page="cases">К КЕЙСАМ ↗</button></div>
+      </section>
+
+      <section class="page" id="discover-page">
+        <div class="page-intro"><div class="eyebrow">BEYOND THE ALGORITHM</div><h1>FIND YOUR<br><em>NEXT OBSESSION.</em></h1><p>Музыкальные сцены, связанные звучанием, эстетикой и интернет-культурой.</p></div>
+        <div class="discovery-list">
+          <article class="scene-card"><span>01 / NEW WAVE</span><h2>THE NEW<br>UNDERGROUND</h2><p>Nettspend · OsamaSon · Che · xaviersobased · fakemink</p></article>
+          <article class="scene-card"><span>02 / CLOUD & DRAIN</span><h2>INTERNET<br>AFTERIMAGE</h2><p>Yung Lean · Bladee · Ecco2k · Thaiboy Digital · Black Kray</p></article>
+          <article class="scene-card"><span>03 / ELECTRONIC</span><h2>AFTERHOURS<br>TRANSMISSION</h2><p>Snow Strippers · The Hellp · SALEM · CRIM3S · Machine Girl</p></article>
+          <article class="scene-card"><span>04 / TRAP CULTURE</span><h2>NEW ERA<br>ICONS</h2><p>Playboi Carti · Lil Uzi Vert · Yeat · A$AP Rocky · 21 Savage</p></article>
+        </div>
+      </section>
+
+      <section class="page" id="profile-page">
+        <div class="page-intro"><div class="eyebrow">MEMBERSHIP</div><h1>YOUR<br><em>IDENTITY.</em></h1></div>
+        <div class="profile-card"><div class="profile-monogram">A</div><div><div class="eyebrow">ARCHIVE MEMBER</div><h2>COLLECTOR 001</h2><p>Уровень <b id="profile-level">01</b> · Начинающий коллекционер</p></div></div>
+        <div class="profile-stats"><div><strong id="profile-opened">0</strong><span>CASES OPENED</span></div><div><strong id="profile-collected">0</strong><span>ITEMS FOUND</span></div><div><strong id="profile-balance">2 500</strong><span>VAULT CREDITS</span></div></div>
+        <p class="small-note">Прогресс сохраняется на этом устройстве. Синхронизацию между устройствами подключим следующим этапом.</p>
+        <button class="reset-btn" id="reset-progress">СБРОСИТЬ ДЕМО-ПРОГРЕСС</button>
+      </section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-page="home"><span>⌂</span>HOME</button>
+      <button class="nav-item" data-page="cases"><span>▦</span>CASES</button>
+      <button class="nav-item" data-page="vault"><span>◇</span>VAULT</button>
+      <button class="nav-item" data-page="discover"><span>⌕</span>DISCOVER</button>
+      <button class="nav-item" data-page="profile"><span>◉</span>PROFILE</button>
+    </nav>
+  </div>
+
+  <div class="modal-backdrop" id="case-modal" aria-hidden="true">
+    <div class="modal">
+      <button class="close-modal" id="close-modal" aria-label="Закрыть">×</button>
+      <div class="eyebrow" id="modal-kicker">SONIC VAULT / CASE</div>
+      <div class="opening-stage" id="opening-stage">
+        <div class="case-visual"><div class="case-emblem">SV</div><span>SEALED ARCHIVE</span></div>
+      </div>
+      <h2 id="modal-title">NEW WAVE</h2>
+      <p id="modal-description">Один предмет из музыкальной вселенной.</p>
+      <div class="modal-price" id="modal-price">✦ 500</div>
+      <button class="primary-btn modal-open-btn" id="open-case-btn">ОТКРЫТЬ КЕЙС</button>
+      <div class="drop-result hidden" id="drop-result"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
