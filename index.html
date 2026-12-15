@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <title>0UTCA$T — Music Archive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="outcast-intro" id="outcast-intro" aria-label="OUTCAST">
+    <div class="intro-orbit intro-orbit-a"></div><div class="intro-orbit intro-orbit-b"></div>
+    <div class="intro-logo"><span>0$</span><b>OUTCAST</b></div>
+    <div class="intro-caption">MUSIC ARCHIVE <i>·</i> VOL. 001</div>
+  </div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="0UTCA$T home"><span class="mark">0$</span><span>0UTCA$T</span></a>
+      <div class="top-actions">
+        <div class="wallet"><span class="coin">✦</span><span id="balance">7 500</span></div>
+        <button class="avatar" data-page="profile" aria-label="Profile">A</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page active" id="home-page">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="live-dot"></span> PRIVATE MUSIC ARCHIVE / VOL. 001</div>
+            <h1>THE SOUND<br><em>OF CULTURE.</em></h1>
+            <p><span data-i18n="heroDesc">Собирай артистов, редкие релизы и знаковые моменты музыкального интернета.</span></p>
+            <button class="primary-btn" data-page="cases"><span data-i18n="openArchive">ОТКРЫТЬ АРХИВ</span> <span>↗</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="chrome-disc"><div class="disc-center">0$</div></div>
+            <div class="hero-index">№ 001 — EST. 2026</div>
+          </div>
+          <div class="hero-grain"></div>
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow">CURATED DROPS</div><h2><span data-i18n="featuredCases">Избранные кейсы</span></h2></div>
+          <button class="text-btn" data-page="cases"><span data-i18n="allCases">ВСЕ КЕЙСЫ ↗</span></button>
+        </div>
+        <div class="case-grid featured" id="featured-cases"></div>
+
+        <div class="section-heading compact-heading">
+          <div><div class="eyebrow">YOUR COLLECTION</div><h2><span data-i18n="yourVault">Твой архив</span></h2></div>
+          <button class="text-btn" data-page="vault"><span data-i18n="openVault">ОТКРЫТЬ ↗</span></button>
+        </div>
+        <div class="stat-strip">
+          <div><strong id="home-items">0</strong><span><span data-i18n="items">ПРЕДМЕТОВ</span></span></div>
+          <div><strong id="home-rare">0</strong><span>RARE+</span></div>
+          <div><strong id="home-percent">0%</strong><span><span data-i18n="archiveCollected">АРХИВ СОБРАН</span></span></div>
+        </div>
+      </section>
+
+      <section class="page" id="cases-page">
+        <div class="page-intro"><div class="eyebrow">THE CASE CATALOGUE</div><h1>Выбери свой<br><em>DROP.</em></h1><p><span data-i18n="casesDesc">Каждый кейс — отдельная часть музыкальной культуры.</span></p></div>
+        <div class="filter-row" id="case-filters">
+          <button class="filter active" data-filter="all">ВСЁ</button>
+          <button class="filter" data-filter="artist">ARTISTS</button>
+          <button class="filter" data-filter="track">TRACKS</button>
+          <button class="filter" data-filter="album">ALBUMS</button>
+        </div>
+        <div class="case-grid" id="all-cases"></div>
+      </section>
+
+      <section class="page" id="vault-page">
+        <div class="page-intro"><div class="eyebrow">PERSONAL COLLECTION</div><h1>THE <em>VAULT.</em></h1><p><span data-i18n="vaultDesc">Твоя личная коллекция музыкальных находок.</span></p></div>
+        <div class="vault-summary"><div><strong id="vault-count">0</strong><span>COLLECTED</span></div><div><strong id="vault-value">0</strong><span>RARE SCORE</span></div></div>
+        <section class="vault-category" id="vault-artists-section">
+          <div class="vault-category-heading"><div><div class="eyebrow">PEOPLE / CHARACTER ARCHIVE</div><h2>ИСПОЛНИТЕЛИ</h2></div><span class="vault-category-count" id="vault-artists-count">0</span></div>
+          <div class="collection-grid" id="collection-artists"></div>
+        </section>
+        <section class="vault-category" id="vault-tracks-section">
+          <div class="vault-category-heading"><div><div class="eyebrow">SINGLES / AUDIO FINDS</div><h2>ТРЕКИ</h2></div><span class="vault-category-count" id="vault-tracks-count">0</span></div>
+          <div class="collection-grid" id="collection-tracks"></div>
+        </section>
+        <section class="vault-category" id="vault-albums-section">
+          <div class="vault-category-heading"><div><div class="eyebrow">RELEASES / RECORDS</div><h2>АЛЬБОМЫ</h2></div><span class="vault-category-count" id="vault-albums-count">0</span></div>
+          <div class="collection-grid" id="collection-albums"></div>
+        </section>
+        <div class="empty-state" id="empty-state"><div class="empty-symbol">◇</div><h3><span data-i18n="emptyTitle">Архив пока пуст</span></h3><p><span data-i18n="emptyDesc">Открой первый кейс, чтобы получить свою первую находку.</span></p><button class="primary-btn" data-page="cases"><span data-i18n="toCases">К КЕЙСАМ ↗</span></button></div>
+      </section>
+
+      <section class="page" id="discover-page">
+        <div class="page-intro"><div class="eyebrow">BEYOND THE ALGORITHM</div><h1>FIND YOUR<br><em>NEXT OBSESSION.</em></h1><p><span data-i18n="discoverDesc">Музыкальные сцены, связанные звучанием, эстетикой и интернет-культурой.</span></p></div>
+        <div class="discovery-list">
+          <article class="scene-card"><span>01 / NEW WAVE</span><h2>THE NEW<br>UNDERGROUND</h2><p>Nettspend · OsamaSon · Che · xaviersobased · fakemink</p></article>
+          <article class="scene-card"><span>02 / CLOUD & DRAIN</span><h2>INTERNET<br>AFTERIMAGE</h2><p>Yung Lean · Bladee · Ecco2k · Thaiboy Digital · Black Kray</p></article>
+          <article class="scene-card"><span>03 / ELECTRONIC</span><h2>AFTERHOURS<br>TRANSMISSION</h2><p>Snow Strippers · The Hellp · SALEM · CRIM3S · Machine Girl</p></article>
+          <article class="scene-card"><span>04 / TRAP CULTURE</span><h2>NEW ERA<br>ICONS</h2><p>Playboi Carti · Lil Uzi Vert · Yeat · A$AP Rocky · 21 Savage</p></article>
+        </div>
+        <div class="section-heading artist-heading"><div><div class="eyebrow" data-i18n="artistArchiveKicker">CHARACTER ARCHIVE</div><h2 data-i18n="artistArchiveTitle">Лица музыкальной сцены</h2></div></div>
+        <p class="artist-note" data-i18n="artistArchiveNote">Авторские мультяшные интерпретации артистов. Это художественные образы, а не фотографии.</p>
+        <div class="artist-search-wrap"><input id="artist-search" type="search" placeholder="Найти исполнителя / Search artists" aria-label="Search artists"></div>
+        <div class="artist-grid" id="artist-grid"></div>
+      </section>
+
+      <section class="page" id="profile-page">
+        <div class="page-intro"><div class="eyebrow">MEMBERSHIP</div><h1>YOUR<br><em>IDENTITY.</em></h1></div>
+        <div class="profile-card"><div class="profile-monogram">A</div><div><div class="eyebrow">ARCHIVE MEMBER</div><h2>COLLECTOR 001</h2><p><span data-i18n="levelLabel">Уровень </span><b id="profile-level">01</b> · <span data-i18n="beginner">Начинающий коллекционер</span></p></div></div>
+        <div class="profile-stats"><div><strong id="profile-opened">0</strong><span>CASES OPENED</span></div><div><strong id="profile-collected">0</strong><span>ITEMS FOUND</span></div><div><strong id="profile-balance">7 500</strong><span>VAULT CREDITS</span></div></div>
+        <section class="credit-center" aria-labelledby="credit-center-title">
+          <div class="credit-center-head"><div><div class="eyebrow">OUTCAST / CREDIT CENTER</div><h2 id="credit-center-title">КРЕДИТЫ И РИТМ.</h2><p>Ежедневный бонус и небольшая музыкальная мини-игра.</p></div><div class="daily-reward"><span>DAILY DROP</span><strong>✦ 1 400</strong><small>каждый день · 00:00 МСК</small></div></div>
+          <div class="daily-status" id="daily-status" aria-live="polite">Проверяем ежедневную награду…</div>
+          <div class="piano-game">
+            <div class="piano-game-top"><div><span class="eyebrow">TIMING CHALLENGE</span><h3>OUTCAST PIANO</h3><p>Нажимай подсвеченную клавишу в такт. 8 нот за раунд.</p></div><div class="piano-score"><strong id="piano-score">0</strong><span>ПОПАДАНИЙ</span></div></div>
+            <div class="piano-track" id="piano-track"><span>ГОТОВ К ИГРЕ</span></div>
+            <div class="piano-keys" id="piano-keys"><button type="button" data-piano-key="0" aria-label="Клавиша 1">1</button><button type="button" data-piano-key="1" aria-label="Клавиша 2">2</button><button type="button" data-piano-key="2" aria-label="Клавиша 3">3</button><button type="button" data-piano-key="3" aria-label="Клавиша 4">4</button></div>
+            <div class="piano-game-bottom"><span id="piano-feedback" aria-live="polite">За раунд можно получить до 192 кредитов.</span><button class="primary-btn" type="button" id="piano-start">НАЧАТЬ РАУНД ↗</button></div>
+            <div class="piano-limit" id="piano-limit">Дневной лимит мини-игры: 450 кредитов.</div>
+          </div>
+        </section>
+        <p class="small-note"><span data-i18n="progressNote">Прогресс сохраняется на этом устройстве. Синхронизацию между устройствами подключим следующим этапом.</span></p>
+        <button class="reset-btn" id="reset-progress"><span data-i18n="resetProgress">СБРОСИТЬ ДЕМО-ПРОГРЕСС</span></button>
+      </section>
+
+<section class="page" id="settings-page">
+<div class="page-intro"><div class="eyebrow" data-i18n="settingsEyebrow">PERSONALIZE YOUR ARCHIVE</div><h1 data-i18n="settingsTitle">YOUR <em>SETTINGS.</em></h1><p data-i18n="settingsDesc">Настрой внешний вид и язык приложения.</p></div>
+<div class="settings-panel">
+<div class="settings-group"><div><h2 data-i18n="languageTitle"><span data-i18n="languageTitle">Язык интерфейса</span></h2><p data-i18n="languageDesc"><span data-i18n="languageDesc">Весь интерфейс будет переключён на выбранный язык.</span></p></div><div class="choice-row"><button class="filter lang-choice" data-lang="ru">РУССКИЙ</button><button class="filter lang-choice" data-lang="en">ENGLISH</button></div></div>
+<div class="settings-group"><div><h2 data-i18n="appearanceTitle">Режим оформления</h2><p data-i18n="appearanceDesc">Выбери классический вид или стеклянный интерфейс в духе последних версий iOS.</p></div><div class="choice-row"><button class="filter appearance-choice" data-appearance="classic">CLASSIC</button><button class="filter appearance-choice" data-appearance="glass">GLASS</button></div></div>
+<div class="settings-group"><div><h2 data-i18n="accentTitle">Цвет подсветки</h2><p data-i18n="accentDesc">Выбери оттенок неонового свечения по краям карточек и блоков.</p></div><div class="color-control"><input type="color" id="accent-picker" value="#b65cff" aria-label="Accent color"><span id="accent-value">#B65CFF</span></div></div>
+<div class="settings-group"><div><h2 data-i18n="glowTitle">Интенсивность неона</h2><p data-i18n="glowDesc">Регулируй силу свечения.</p></div><div class="range-control"><input type="range" id="glow-range" min="0" max="100" value="55"><span id="glow-value">55%</span></div></div>
+<div class="settings-group"><div><h2 data-i18n="previewTitle">Предпросмотр</h2><p data-i18n="previewDesc">Так будет выглядеть выбранный оттенок.</p></div><div class="glow-preview" data-i18n="previewLabel">OUTCAST GLOW</div></div>
+<button class="reset-btn" id="reset-settings" data-i18n="resetSettings">СБРОСИТЬ НАСТРОЙКИ</button>
+</div></section>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-page="home"><span>⌂</span><b data-i18n="navHome">HOME</b></button>
+      <button class="nav-item" data-page="cases"><span>▦</span><b data-i18n="navCases">CASES</b></button>
+      <button class="nav-item" data-page="vault"><span>◇</span><b data-i18n="navVault">VAULT</b></button>
+      <button class="nav-item" data-page="discover"><span>⌕</span><b data-i18n="navDiscover">DISCOVER</b></button>
+      <button class="nav-item" data-page="profile"><span>◉</span><b data-i18n="navProfile">PROFILE</b></button><button class="nav-item" data-page="settings"><span>⚙</span><b data-i18n="navSettings">SETTINGS</b></button>
+    </nav>
+  </div>
+
+  <div class="modal-backdrop" id="case-modal" aria-hidden="true">
+    <div class="modal">
+      <button class="close-modal" id="close-modal" aria-label="Закрыть">×</button>
+      <div class="eyebrow" id="modal-kicker">0UTCA$T / CASE</div>
+      <div class="opening-stage" id="opening-stage">
+        <div class="case-visual"><div class="case-emblem">0$</div><span>SEALED ARCHIVE</span></div>
+      </div>
+      <h2 id="modal-title">NEW WAVE</h2>
+      <p id="modal-description"><span data-i18n="modalDescription">Один предмет из музыкальной вселенной.</span></p>
+      <div class="modal-price" id="modal-price">✦ 500</div>
+      <button class="primary-btn modal-open-btn" id="open-case-btn"><span data-i18n="openCase">ОТКРЫТЬ КЕЙС</span></button>
+      <div class="drop-result hidden" id="drop-result"></div>
+    </div>
+  </div>
+  <div class="artist-model-backdrop" id="artist-model-modal" aria-hidden="true">
+    <section class="artist-model-panel artist-profile-panel" role="dialog" aria-modal="true" aria-labelledby="model-title">
+      <button class="close-modal" id="close-model" aria-label="Закрыть">×</button>
+      <div class="eyebrow">OUTCAST / ARTIST PROFILE</div>
+      <h2 id="model-title">Playboi Carti</h2>
+      <p class="model-subtitle" id="model-subtitle">VAMP / RED PUNK</p>
+      <div class="artist-3d-wrap">
+        <div class="artist-3d-stage" id="artist-profile-art" aria-label="Интерактивная стилизованная 3D-модель артиста"></div>
+        <div class="model-controls"><span>↔ ПЕРЕТАСКИВАЙ, ЧТОБЫ ПОВЕРНУТЬ МОДЕЛЬ</span><button class="filter" type="button" id="model-reset">СБРОСИТЬ РАКУРС</button></div>
+      </div>
+      <div class="artist-origin" id="artist-origin"></div>
+      <div class="artist-profile-style" id="artist-profile-style"></div>
+      <p class="artist-profile-description" id="artist-profile-description"></p>
+      <div class="model-disclaimer">ОРИГИНАЛЬНАЯ СТИЛИЗОВАННАЯ ИЛЛЮСТРАЦИЯ OUTCAST · НЕ ФОТОГРАФИЯ</div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
